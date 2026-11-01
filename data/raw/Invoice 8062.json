@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "companyName": "Jupiter Courier Services",
+    "companyUen": "53502679W",
+    "companyEmail": "jupitercouriersg@gmail.com",
+    "companyPhone": "9769 5999",
+    "invoiceNo": "8062",
+    "invoiceDate": "2026-10-31",
+    "dueDate": "2026-11-30",
+    "gstRate": "9",
+    "customerName": "Progress Piling Co Pte Ltd",
+    "customerAttn": "Finance",
+    "customerAddress": "5 Upper Aljunied Link #06-05 Quartz Industrial Building Singapore 367903\n",
+    "paynowUen": "53502679W",
+    "paymentTerms": "Net 30 days",
+    "bankName": "Maybank Singapore",
+    "bankAccountNumber": "04011614980",
+    "invoiceNotes": "",
+    "gstEnabled": false
+  },
+  "items": [
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 25,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-10-02",
+      "pickup": "Same Day",
+      "dropoff": "",
+      "consignNbr": "800530",
+      "notes": "⚠ region missing not recognized, defaulted to CBD"
+    },
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 20,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-10-08",
+      "pickup": "Same Day",
+      "dropoff": "",
+      "consignNbr": "800542",
+      "notes": "⚠ region missing not recognized, defaulted to CBD"
+    },
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 28,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-10-08",
+      "pickup": "Quick Service",
+      "dropoff": "",
+      "consignNbr": "801802",
+      "notes": "⚠ region missing not recognized, defaulted to CBD"
+    },
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 12,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-10-20",
+      "pickup": "Same Day",
+      "dropoff": "",
+      "consignNbr": "800544",
+      "notes": "⚠ region missing not recognized, defaulted to CBD"
+    },
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 12,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-10-27",
+      "pickup": "Same Day",
+      "dropoff": "",
+      "consignNbr": "800494",
+      "notes": "⚠ region missing not recognized, defaulted to CBD"
+    },
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 22,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-10-27",
+      "pickup": "Same Day",
+      "dropoff": "",
+      "consignNbr": "800495",
+      "notes": "⚠ region missing not recognized, defaulted to CBD"
+    }
+  ]
+}
