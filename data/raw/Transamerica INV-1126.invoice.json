@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "companyName": "Jupiter Courier Services",
+    "companyUen": "53502679W",
+    "companyEmail": "jupitercouriersg@gmail.com",
+    "companyPhone": "9769 5999",
+    "invoiceNo": "INV-1126",
+    "invoiceDate": "2026-11-27",
+    "dueDate": "2026-11-27",
+    "gstRate": "9",
+    "customerName": "Transamerica Life (Bermuda) Ltd.",
+    "customerAttn": "",
+    "customerAddress": "18 Cross Street #12-02, 18 Cross\nSingapore 048423",
+    "paynowUen": "53502679W",
+    "paymentTerms": "Net 30 days",
+    "bankName": "Maybank Singapore",
+    "bankAccountNumber": "04011614980",
+    "invoiceNotes": "",
+    "gstEnabled": false
+  },
+  "items": [
+    {
+      "serviceType": "Van Service",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 80,
+      "surcharge": 0,
+      "override": false,
+      "orderDate": "2026-11-26",
+      "pickup": "18 Cross St",
+      "dropoff": "138 Market St",
+      "consignNbr": "CONSIGN-801877",
+      "notes": "Same-day delivery (11:00am cut-off)"
+    }
+  ]
+}
