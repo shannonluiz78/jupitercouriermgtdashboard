@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "companyName": "Jupiter Courier Services",
+    "companyUen": "53502679W",
+    "companyEmail": "jupitercouriersg@gmail.com",
+    "companyPhone": "9769 5999",
+    "invoiceNo": "TMCPL INV-1104",
+    "invoiceDate": "2026-12-01",
+    "dueDate": "2026-12-31",
+    "gstRate": "9",
+    "customerName": "Thye Moh Chan",
+    "customerAttn": "",
+    "customerAddress": "",
+    "paynowUen": "53502679W",
+    "paymentTerms": "Net 30 days",
+    "bankName": "Maybank Singapore",
+    "bankAccountNumber": "04011614980",
+    "invoiceNotes": "",
+    "gstEnabled": false
+  },
+  "items": [
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 20,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-11-17",
+      "pickup": "TMCPL",
+      "dropoff": "MPACT",
+      "consignNbr": "800585",
+      "notes": "Same-day delivery (11:00am cut-off) · ⚠ region missing not recognized, defaulted to CBD"
+    }
+  ]
+}

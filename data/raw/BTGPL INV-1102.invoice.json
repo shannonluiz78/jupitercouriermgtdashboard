@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "companyName": "Jupiter Courier Services",
+    "companyUen": "53502679W",
+    "companyEmail": "jupitercouriersg@gmail.com",
+    "companyPhone": "9769 5999",
+    "invoiceNo": "BTGPL INV-1102",
+    "invoiceDate": "2026-12-01",
+    "dueDate": "2026-12-31",
+    "gstRate": "9",
+    "customerName": "BreadTalk Group Pte Ltd",
+    "customerAttn": "",
+    "customerAddress": "",
+    "paynowUen": "53502679W",
+    "paymentTerms": "Net 30 days",
+    "bankName": "Maybank Singapore",
+    "bankAccountNumber": "04011614980",
+    "invoiceNotes": "",
+    "gstEnabled": false
+  },
+  "items": [
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 20,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-11-25",
+      "pickup": "BreadTalk Group Pte Ltd",
+      "dropoff": "UOB",
+      "consignNbr": "800679",
+      "notes": "Same-day delivery (11:00am cut-off) · ⚠ region missing not recognized, defaulted to CBD"
+    },
+    {
+      "serviceType": "Document",
+      "region": "CBD|20",
+      "qty": 1,
+      "rate": 20,
+      "surcharge": 0,
+      "override": true,
+      "orderDate": "2026-11-27",
+      "pickup": "BreadTalk Group Pte Ltd",
+      "dropoff": "UOB",
+      "consignNbr": "800802",
+      "notes": "Same-day delivery (11:00am cut-off) · ⚠ region missing not recognized, defaulted to CBD"
+    }
+  ]
+}
